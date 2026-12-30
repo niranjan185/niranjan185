@@ -360,8 +360,6 @@ My interests in artificial intelligence center on building applications that ret
 
 <!-- <br/> -->
 
---- -->
-
 <!-- ## Contribution Activity
 
 <div align="center">
@@ -373,8 +371,6 @@ My interests in artificial intelligence center on building applications that ret
 </div>
 
 <!-- <br/> -->
-
---- -->
 
 <!-- ## Contribution Snake
 
