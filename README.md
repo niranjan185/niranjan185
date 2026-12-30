@@ -33,13 +33,13 @@
 <br/>
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=niranjan185&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile Views" />
+<!-- <img src="https://komarev.com/ghpvc/?username=niranjan185&label=Profile%20Views&color=7C3AED&style=flat-square" alt="Profile Views" />
 <a href="https://github.com/niranjan185?tab=followers">
   <img src="https://img.shields.io/github/followers/niranjan185?label=Followers&style=flat-square&logo=github&logoColor=white&color=6366F1&labelColor=151128" alt="Followers" />
 </a>
 <a href="https://github.com/niranjan185?tab=repositories">
   <img src="https://img.shields.io/github/stars/niranjan185?label=Total%20Stars&style=flat-square&logo=github&logoColor=white&color=8B5CF6&labelColor=151128" alt="GitHub Stars" />
-</a>
+</a> -->
 
 </div>
 
@@ -358,7 +358,7 @@ My interests in artificial intelligence center on building applications that ret
 
 </div>
 
-<br/>
+<!-- <br/> -->
 
 --- -->
 
@@ -372,7 +372,7 @@ My interests in artificial intelligence center on building applications that ret
 
 </div>
 
-<br/>
+<!-- <br/> -->
 
 --- -->
 
