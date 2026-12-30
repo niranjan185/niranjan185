@@ -320,8 +320,6 @@ My interests in artificial intelligence center on building applications that ret
 
 </div>
 
-<br/>
-
 ---
 
 <!-- ## GitHub Analytics
@@ -335,16 +333,11 @@ My interests in artificial intelligence center on building applications that ret
   <img width="49%" src="https://streak-stats.demolab.com/?user=niranjan185&hide_border=true&background=0D0B19&ring=8B5CF6&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=DDD6FE&dates=A5B4FC&stroke=312E81&border_radius=12" alt="GitHub Contribution Streak" />
 </a> -->
 
-<br/>
-<br/>
-
 <!-- <a href="https://github.com/niranjan185?tab=repositories">
   <img width="52%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=niranjan185&layout=compact&langs_count=8&hide_border=true&bg_color=0D0B19&title_color=C4B5FD&text_color=DDD6FE&border_radius=12&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
 </a> -->
 
 </div>
-
-<br/>
 
 ---
 
