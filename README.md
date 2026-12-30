@@ -10,9 +10,9 @@
 <br/>
 
 <img src="https://img.shields.io/badge/B.Tech-Computer%20Science-7C3AED?style=flat-square&labelColor=151128" alt="Computer Science" />
-<img src="https://img.shields.io/badge/Mohan%20Babu%20University-2023%20%E2%80%93%202027-6366F1?style=flat-square&labelColor=151128" alt="University" />
+<!-- <img src="https://img.shields.io/badge/Mohan%20Babu%20University-2023%20%E2%80%93%202027-6366F1?style=flat-square&labelColor=151128" alt="University" />
 <img src="https://img.shields.io/badge/CGPA-9.35%2F10-8B5CF6?style=flat-square&labelColor=151128" alt="CGPA" />
-<img src="https://img.shields.io/badge/Location-Tirupati%2C%20India-4F46E5?style=flat-square&labelColor=151128&logo=googlemaps&logoColor=white" alt="Location" />
+<img src="https://img.shields.io/badge/Location-Tirupati%2C%20India-4F46E5?style=flat-square&labelColor=151128&logo=googlemaps&logoColor=white" alt="Location" /> -->
 
 <br/>
 <br/>
@@ -289,7 +289,7 @@ My interests in artificial intelligence center on building applications that ret
 | Recognition | Details |
 | :---: | :---: |
 | **Coding Contest League** | First Place · Mohan Babu University · 2024 |
-| **Academic Performance** | 9.35 / 10 CGPA · Computer Science |
+| **Academic Performance** | 9.24 / 10 CGPA · Computer Science |
 | **Machine Learning & Big Data Engineer** | Career Pathway Certification · 2024 |
 | **Hackathon Participation** | Participated in two collaborative hackathons · 2024 |
 | **Academic Research** | Multilingual AI and knowledge retrieval through IP-SAKTI Sahayak |
@@ -308,10 +308,10 @@ My interests in artificial intelligence center on building applications that ret
 <a href="https://leetcode.com/u/Niranjan_reddy1/">
   <img src="https://img.shields.io/badge/LeetCode-6D28D9?style=for-the-badge&logo=leetcode&logoColor=white" height="40" alt="LeetCode Profile" />
 </a>
-&nbsp;&nbsp;
+<!-- &nbsp;&nbsp;
 <a href="https://www.geeksforgeeks.org/explore">
   <img src="https://img.shields.io/badge/GeeksforGeeks_Practice-4338CA?style=for-the-badge&logo=geeksforgeeks&logoColor=white" height="40" alt="GeeksforGeeks Practice" />
-</a>
+</a> -->
 
 <br/>
 <br/>
@@ -324,7 +324,7 @@ My interests in artificial intelligence center on building applications that ret
 
 ---
 
-## GitHub Analytics
+<!-- ## GitHub Analytics
 
 <div align="center">
 
@@ -333,14 +333,14 @@ My interests in artificial intelligence center on building applications that ret
 </a>
 <a href="https://github.com/niranjan185">
   <img width="49%" src="https://streak-stats.demolab.com/?user=niranjan185&hide_border=true&background=0D0B19&ring=8B5CF6&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=C4B5FD&sideLabels=DDD6FE&dates=A5B4FC&stroke=312E81&border_radius=12" alt="GitHub Contribution Streak" />
-</a>
+</a> -->
 
 <br/>
 <br/>
 
-<a href="https://github.com/niranjan185?tab=repositories">
+<!-- <a href="https://github.com/niranjan185?tab=repositories">
   <img width="52%" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=niranjan185&layout=compact&langs_count=8&hide_border=true&bg_color=0D0B19&title_color=C4B5FD&text_color=DDD6FE&border_radius=12&custom_title=Most%20Used%20Languages" alt="Most Used Languages" />
-</a>
+</a> -->
 
 </div>
 
@@ -348,7 +348,7 @@ My interests in artificial intelligence center on building applications that ret
 
 ---
 
-## GitHub Trophies
+<!-- ## GitHub Trophies
 
 <div align="center">
 
@@ -360,9 +360,9 @@ My interests in artificial intelligence center on building applications that ret
 
 <br/>
 
----
+--- -->
 
-## Contribution Activity
+<!-- ## Contribution Activity
 
 <div align="center">
 
@@ -374,9 +374,9 @@ My interests in artificial intelligence center on building applications that ret
 
 <br/>
 
----
+--- -->
 
-## Contribution Snake
+<!-- ## Contribution Snake
 
 <div align="center">
 
@@ -386,7 +386,7 @@ My interests in artificial intelligence center on building applications that ret
 
 </div>
 
-<br/>
+<br/> -->
 
 ---
 
@@ -463,7 +463,7 @@ I’m always open to discussing technical ideas, collaborative projects and oppo
 
 <br/>
 
----
+<!-- ---
 
 <div align="center">
 
@@ -476,4 +476,4 @@ I’m always open to discussing technical ideas, collaborative projects and oppo
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0B19,45:3730A3,100:7C3AED&height=130&section=footer" alt="Footer" />
 
-</div>
+</div> -->
